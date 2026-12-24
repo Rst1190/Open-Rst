@@ -1,0 +1,6 @@
+{
+  "name": "Realworld",
+  "description": "Next-generation geopolitical strategy simulator with interconnected economics, international trade, diplomacy, defense, smart AI, and dynamic world events.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
